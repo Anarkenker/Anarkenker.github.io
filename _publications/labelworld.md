@@ -5,7 +5,8 @@ order: 2
 tags:
   - World Models
   - Dynamic Label Placement
-pub_last: '<span class="badge badge-pill badge-publication badge-under-review">Under Review</span>'
+pub: IEEE VR
+pub_post: " (Accepted)"
 cover: /assets/images/covers/LabelWorld-pipeline.png
 authors:
   - Shengwen Fu

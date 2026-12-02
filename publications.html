@@ -4,7 +4,7 @@ title: Publications
 navbar_title: Publications
 ---
 {% assign papers = site.publications | sort: "order" | reverse %}
-<h1 class="h3 pt-3 mb-4">Manuscripts Under Review</h1>
+<h1 class="h3 pt-3 mb-4">Publications</h1>
 <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
     {% for item in papers %}
         {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
