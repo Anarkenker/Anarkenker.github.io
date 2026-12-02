@@ -5,7 +5,7 @@ order: 2
 tags:
   - World Models
   - Dynamic Label Placement
-pub: IEEE VR
+pub: IEEE VR (CCF A)
 pub_post: " (Accepted)"
 cover: /assets/images/covers/LabelWorld-pipeline.png
 authors:
