@@ -2,9 +2,9 @@
 <article class="row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
     <div class="col-md-3 col-xl-2 p-3">
         {% if item.cover %}
-        <img src="{{ item.cover | relative_url }}" alt="{{ item.name | escape }}" class="w-100 rounded-sm" style="max-width: 140px;" loading="lazy">
+        <img src="{{ item.cover | relative_url }}" alt="{{ item.name | escape }}" class="card-cover rounded-sm" loading="lazy">
         {% else %}
-        <svg class="bubble-visual-hash w-100 rounded-sm" data-bubble-visual-hash="{{ item.url | escape }}" viewBox="0 0 300 200" style="max-width: 140px;" aria-hidden="true"></svg>
+        <svg class="bubble-visual-hash card-cover rounded-sm" data-bubble-visual-hash="{{ item.url | escape }}" viewBox="0 0 300 200" aria-hidden="true"></svg>
         {% endif %}
     </div>
     <div class="col-md-9 col-xl-10 p-3 pt-0 pt-md-3 pl-md-0">

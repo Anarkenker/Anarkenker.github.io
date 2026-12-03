@@ -108,15 +108,13 @@ div.lazy {
     color: #495057;
 }
 
-.publication-item-grid {
-    display: grid;
-    grid-template-columns: clamp(14rem, 28%, 16rem) minmax(0, 1fr);
+.card-cover {
+    width: 100%;
+    max-width: 140px;
 }
 
 .publication-cover {
     display: block;
-    width: 100%;
-    max-width: 15.5rem;
     aspect-ratio: 10 / 7;
     object-fit: contain;
     background-color: #fff;
