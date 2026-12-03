@@ -6,7 +6,7 @@ tags:
   - AR Authoring
   - Object-Anchored Annotations
 pub_last: '<span class="badge badge-pill badge-publication badge-under-review">Under Review</span>'
-cover: /assets/images/covers/labelar-overview.png
+cover: /assets/images/covers/labelar-pipeline.png
 authors:
   - Shengwen Fu
   - Hongyi Yang
