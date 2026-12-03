@@ -6,7 +6,7 @@ tags:
   - External Labeling
   - Layout Programs
 pub_last: '<span class="badge badge-pill badge-publication badge-under-review">Under Review</span>'
-cover: /assets/images/covers/labelcode-overview.png
+cover: /assets/images/covers/labelcode-teaser.png
 authors:
   - Shengwen Fu
   - Jinao Wu
