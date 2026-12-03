@@ -1,7 +1,7 @@
 ---
 title: "Automating Multi-View Quality Assessment of 3D Annotation Layouts"
 selected: true
-order: 0
+order: -1
 tags:
   - 3D Annotation
   - Multimodal Quality Assessment
