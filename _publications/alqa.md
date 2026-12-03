@@ -16,4 +16,6 @@ authors:
   - Bingyao Huang
   - Jingwei Qu#
 abstract: "We use human ratings to train a multimodal model to assess 3D annotation layouts across five views and five quality dimensions."
+links:
+  arXiv HTML: https://arxiv.org/html/2611.27621v1
 ---
