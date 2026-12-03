@@ -7,7 +7,7 @@ tags:
   - Dynamic Label Placement
 pub: IEEE VR (CCF A)
 pub_post: " (Accepted)"
-cover: /assets/images/covers/LabelWorld-pipeline.png
+cover: /assets/images/covers/labelworld-demo.gif
 authors:
   - Shengwen Fu
   - Yuxin Jiang
